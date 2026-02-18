@@ -1,0 +1,29 @@
+{
+    "name": "Disease Monitor API",
+    "version": "1.0.0",
+    "description": "Real-time infectious disease monitoring platform",
+    "main": "functions/api/index.js",
+    "scripts": {
+        "dev": "npx wrangler pages dev .",
+        "deploy": "npx wrangler pages deploy . --project-name=disease-monitor",
+        "update": "bash update.sh",
+        "test": "echo 'Tests not configured'"
+    },
+    "keywords": [
+        "disease",
+        "monitoring",
+        "health",
+        "outbreak",
+        "epidemiology"
+    ],
+    "author": "Disease Monitor Team",
+    "license": "MIT",
+    "dependencies": {
+        "chart.js": "^4.4.1",
+        "leaflet": "^1.9.4"
+    },
+    "devDependencies": {
+        "@cloudflare/workers-types": "^4.20240117.0",
+        "wrangler": "^3.24.0"
+    }
+}
